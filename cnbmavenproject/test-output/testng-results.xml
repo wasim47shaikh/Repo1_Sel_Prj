@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-09T11:08:56 IST" name="Default suite" finished-at="2025-12-09T11:09:23 IST" duration-ms="26990">
+    <groups>
+    </groups>
+    <test started-at="2025-12-09T11:08:56 IST" name="Default test" finished-at="2025-12-09T11:09:23 IST" duration-ms="26990">
+      <class name="extentReports.AddScreenshotIntoReports">
+        <test-method signature="addScreenshot()[pri:0, instance:extentReports.AddScreenshotIntoReports@18078bef]" started-at="2025-12-09T11:08:56 IST" name="addScreenshot" finished-at="2025-12-09T11:09:22 IST" duration-ms="26887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addScreenshot -->
+      </class> <!-- extentReports.AddScreenshotIntoReports -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
