@@ -12,7 +12,7 @@ public class Bajaj {
 	{
 		WebDriver driver=new ChromeDriver();
 		driver.get("https://www.bajajauto.com/");
-		Reporter.log("Bajaj launched",true);
+		Reporter.log("Bajaj is not launched",true);
 	}
 
 }

@@ -12,7 +12,7 @@ public class KtmTest {
 	{
 		WebDriver driver=new ChromeDriver();
 		driver.get("https://www.ktmindia.com/");
-		Reporter.log("ktm launched",true);
+		Reporter.log("ktm is not launched",true);
 	}
 
 }
